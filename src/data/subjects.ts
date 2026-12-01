@@ -1,5 +1,3 @@
-import { roboticsQuestions } from './roboticsQuestions';
-
 export type Topic = [term: string, definition: string, scenario: string, objective: string];
 export type Calculation = [prompt: string, correct: string, optionB: string, optionC: string, optionD: string];
 export interface Formula { name: string; display: string; tokens: string[]; }
@@ -52,32 +50,6 @@ export const subjects: Subject[] = [
           ["Mejora continua", "Ciclo repetido de medir procesos, identificar oportunidades, aplicar cambios y verificar resultados.", "Tras revisar errores de entrega, el equipo modifica el flujo y vuelve a medirlos.", "mejorar procesos gradualmente con evidencia"],
           ["Punto de equilibrio", "Nivel de ventas en el que los ingresos totales igualan los costos totales y no hay utilidad ni pérdida.", "El negocio quiere saber cuántas licencias debe vender para cubrir sus costos.", "identificar el nivel de ventas que cubre los costos"],
           ["Retorno sobre la inversión (ROI)", "Indicador que compara el beneficio neto de una inversión con los recursos que se destinaron a ella.", "La gerencia compara la ganancia obtenida con el capital invertido.", "evaluar el beneficio obtenido frente a los recursos invertidos"]
-        ],
-      },
-      {
-        name: "Arquitectura de Software",
-        description: "Requerimientos, estilos, atributos de calidad, documentación y evaluación de arquitecturas.",
-        topics: [
-          ["Arquitectura de software", "Estructuras fundamentales de un sistema, sus elementos, relaciones y principios que guían su evolución.", "Antes de programar, el equipo acuerda componentes, dependencias e interfaces principales.", "definir estructuras y decisiones que guían el sistema"],
-          ["Requerimiento funcional", "Descripción de un servicio, comportamiento o tarea que el sistema debe ofrecer.", "El sistema debe permitir que un cliente consulte el estado de su pedido.", "especificar qué servicio o comportamiento brinda el sistema"],
-          ["Atributo de calidad", "Propiedad medible o evaluable que expresa cómo debe comportarse el sistema, como seguridad o rendimiento.", "El equipo establece que una consulta debe responder en menos de dos segundos.", "describir una cualidad del sistema con criterios evaluables"],
-          ["Interesado (stakeholder)", "Persona, grupo u organización que afecta o recibe impacto de las decisiones del sistema.", "Usuarios, operaciones y cumplimiento revisan prioridades y restricciones.", "identificar a quienes influyen o son afectados por la arquitectura"],
-          ["Usabilidad", "Grado en que usuarios específicos pueden lograr objetivos con efectividad, eficiencia y satisfacción.", "En una prueba, usuarios completan tareas con pocos errores y sin capacitación extensa.", "facilitar el uso efectivo y satisfactorio del sistema"],
-          ["Rendimiento", "Capacidad del sistema para responder y procesar carga dentro de límites de tiempo y recursos.", "Una plataforma mantiene tiempos de respuesta acordados durante el pico de solicitudes.", "controlar tiempos de respuesta y consumo de recursos"],
-          ["Disponibilidad", "Proporción del tiempo en que un sistema está operativo y accesible.", "Un servicio incorpora redundancia para reducir interrupciones.", "mantener el servicio accesible durante el tiempo requerido"],
-          ["Modificabilidad", "Facilidad y costo de cambiar el sistema para corregirlo, adaptarlo o añadir capacidades.", "Un cambio en impuestos puede hacerse en un módulo aislado sin rehacer toda la aplicación.", "contener el impacto y costo de los cambios"],
-          ["Arquitectura en capas", "Estilo que separa responsabilidades en niveles y limita dependencias entre ellos.", "Presentación, lógica de negocio y acceso a datos se organizan en capas diferenciadas.", "separar responsabilidades mediante niveles definidos"],
-          ["Microservicios", "Estilo que organiza capacidades en servicios pequeños, desplegables y comunicados mediante contratos.", "El equipo despliega facturación sin publicar de nuevo el catálogo completo.", "aislar capacidades para que evolucionen y desplieguen de forma independiente"],
-          ["Arquitectura dirigida por eventos", "Estilo donde productores y consumidores intercambian eventos para comunicar cambios de estado.", "Al confirmarse una compra, otros servicios reaccionan al evento sin acoplarse directamente.", "desacoplar componentes mediante publicación y consumo de eventos"],
-          ["MVC", "Patrón que separa modelo de datos y lógica, vista de presentación y controlador de interacción.", "Una aplicación divide el estado del dominio, la interfaz y el manejo de acciones.", "separar modelo, presentación y control de interacción"],
-          ["Cohesión", "Grado en que las responsabilidades de un módulo están relacionadas y enfocadas en un propósito.", "Un módulo de pagos contiene funciones relacionadas exclusivamente con cobros.", "mantener responsabilidades relacionadas dentro de un módulo"],
-          ["Acoplamiento", "Grado de dependencia entre módulos; reducirlo limita el efecto de cambios entre componentes.", "Un módulo usa una interfaz estable en vez de depender de detalles internos de otro.", "minimizar dependencias rígidas entre componentes"],
-          ["Conector arquitectónico", "Mecanismo de interacción entre componentes, como llamada, mensaje, evento o flujo de datos.", "Dos servicios se comunican mediante mensajes con un contrato acordado.", "describir cómo interactúan los componentes"],
-          ["Vista arquitectónica", "Representación de un sistema desde la perspectiva de intereses concretos de sus participantes.", "Una vista de despliegue muestra nodos, procesos y asignaciones físicas.", "comunicar una estructura pertinente a un grupo de interesados"],
-          ["Vista física o de despliegue", "Representa la asignación del software a infraestructura, nodos y conexiones de ejecución.", "El diagrama muestra servidores, contenedores, zonas y enlaces de red.", "explicar dónde se ejecutan los elementos del sistema"],
-          ["Documentación de arquitectura", "Registro claro de vistas, elementos, relaciones, decisiones, restricciones y justificaciones.", "Un nuevo equipo necesita comprender decisiones y consecuencias sin depender de memoria oral.", "facilitar comunicación, comprensión y evolución del sistema"],
-          ["ADD (Attribute-Driven Design)", "Método iterativo que deriva la arquitectura de los requerimientos de calidad y restricciones priorizados.", "El diseño prioriza seguridad y rendimiento y selecciona tácticas para responder a esos escenarios.", "diseñar arquitectura guiándose por atributos de calidad"],
-          ["ATAM", "Método para analizar compensaciones, riesgos y sensibilidad de decisiones frente a atributos de calidad.", "Los interesados comparan alternativas y descubren que una mejora de rendimiento aumenta el costo.", "evaluar riesgos y equilibrios entre atributos de calidad"]
         ],
       },
       {
@@ -202,113 +174,4 @@ export const subjects: Subject[] = [
           19: { name: "Análisis incremental", display: "Beneficio incremental neto = ahorro adicional − costo adicional", tokens: ["Beneficio neto", "=", "ahorro adicional", "−", "costo adicional"] }
         }
       },
-      {
-        name: "Programación distribuida",
-        description: "Procesamiento asíncrono y funciones distribuidas para Workly: colas, workers, eventos, reintentos y consistencia.",
-        topics: [
-          ["Sistema distribuido", "Conjunto de procesos en equipos distintos que se comunican por una red y coordinan para ofrecer un servicio.", "La API de Workly recibe solicitudes mientras otros servicios procesan notificaciones y reportes.", "coordinar componentes independientes que se comunican por red"],
-          ["Cola de tareas", "Estructura que almacena trabajos pendientes para que consumidores los procesen de forma asíncrona.", "La API agrega el envío de un correo a la cola y responde sin esperar a que el correo salga.", "desacoplar la recepción de una tarea de su ejecución"],
-          ["Worker", "Proceso consumidor que obtiene trabajos de una cola y ejecuta la lógica asociada.", "Varios procesos de fondo toman tareas de notificación disponibles.", "procesar trabajos en segundo plano desde una cola"],
-          ["Productor y consumidor", "El productor publica mensajes y el consumidor los recibe y procesa, sin requerir una llamada directa entre ambos.", "El servicio de tareas publica un evento y el servicio de reportes lo consume.", "separar quien genera un mensaje de quien lo procesa"],
-          ["Procesamiento asíncrono", "Ejecución que permite continuar sin esperar la finalización inmediata de una operación lenta o remota.", "La interfaz confirma que una solicitud fue aceptada mientras un worker prepara el informe.", "evitar bloquear una petición mientras se completa una tarea de fondo"],
-          ["Concurrencia", "Ejecución de varias tareas en periodos solapados, con coordinación cuando comparten recursos.", "Workers procesan tareas diferentes al mismo tiempo para aumentar el rendimiento.", "procesar varios trabajos simultáneamente sin conflictos"],
-          ["Reintento con espera", "Repetición limitada de una operación transitoria, normalmente con demoras crecientes entre intentos.", "Si un proveedor de correo no responde, Workly reintenta después de una pausa.", "recuperarse de fallas temporales sin reintentar indefinidamente"],
-          ["Idempotencia", "Propiedad por la que repetir la misma operación produce el mismo efecto final que ejecutarla una vez.", "Una solicitud de creación repetida tras un timeout no debe duplicar el mismo registro.", "evitar efectos duplicados cuando una operación se reenvía"],
-          ["Entrega al menos una vez", "Garantía en la que un mensaje puede procesarse una o más veces, por lo que el consumidor debe tolerar duplicados.", "Una cola vuelve a entregar un trabajo si no recibió confirmación del worker.", "aceptar reentregas y diseñar el consumidor de forma idempotente"],
-          ["Confirmación de mensaje (ack)", "Señal del consumidor de que terminó correctamente un trabajo y que puede retirarse de la cola.", "El worker confirma el trabajo solo después de guardar el resultado.", "indicar a la cola que el trabajo se procesó exitosamente"],
-          ["Timeout", "Límite de tiempo para esperar una operación antes de considerarla fallida o cancelar la espera.", "Una llamada a un servicio remoto deja de esperar después de un plazo configurado.", "evitar que una operación remota espere indefinidamente"],
-          ["Circuit breaker", "Mecanismo que detiene temporalmente llamadas a un servicio que falla repetidamente y permite probar su recuperación más tarde.", "Workly pausa llamadas a un proveedor caído para evitar saturarlo y liberar recursos.", "contener fallas repetidas de un servicio dependiente"],
-          ["Partición de datos", "División de un conjunto de datos entre nodos para distribuir almacenamiento y carga.", "Los registros se asignan a particiones según el identificador de usuario.", "distribuir los datos y el trabajo entre varios nodos"],
-          ["Replicación", "Mantenimiento de copias de datos en varios nodos para mejorar disponibilidad o lectura.", "Un servicio conserva réplicas para continuar leyendo si un nodo deja de responder.", "mantener copias de datos en distintos nodos"],
-          ["Consistencia eventual", "Modelo en el que réplicas pueden diferir temporalmente pero convergen si dejan de llegar actualizaciones.", "Un cambio de perfil aparece en una réplica secundaria unos instantes después.", "entender que copias distribuidas pueden actualizarse con retraso"],
-          ["Evento de dominio", "Registro de un hecho relevante que ya ocurrió y que otros componentes pueden consumir.", "Al completarse una tarea, el servicio publica `TaskCompleted` para actualizar notificaciones.", "comunicar un cambio ocurrido sin acoplar directamente servicios"],
-          ["Dead-letter queue", "Cola de aislamiento para mensajes que agotaron los intentos de procesamiento o no pueden completarse.", "Un trabajo inválido se mueve a una cola de revisión en vez de bloquear la cola principal.", "separar trabajos fallidos para inspeccionarlos y recuperarlos"],
-          ["Orden de mensajes", "Propiedad que determina si los mensajes se procesan en el mismo orden en que se publicaron.", "Las actualizaciones de una misma tarea deben conservar su secuencia aunque haya varios workers.", "preservar la secuencia cuando el flujo de negocio lo requiere"],
-          ["Observabilidad distribuida", "Uso conjunto de logs, métricas y trazas para entender el comportamiento de operaciones entre servicios.", "Una traza enlaza la solicitud de la API con el trabajo de cola y la llamada del worker.", "diagnosticar el recorrido y desempeño de una operación entre servicios"],
-          ["Consistencia e idempotencia en operaciones", "Diseño que controla escrituras repetidas y fallidas para mantener resultados confiables ante reintentos.", "Un identificador de operación permite detectar si una reserva ya fue creada.", "preservar resultados correctos ante reenvíos y fallas de red"]
-        ],
-        codeQuestions: {
-          0: {
-            prompt: "En este ejemplo didáctico de Workly, ¿qué responsabilidad tiene `enqueueTask`?",
-            snippet: "async function enqueueTask(task) {\n  return queue.add('workly-task', task);\n}",
-            choices: ["Guardar la tarea en una cola para procesarla después", "Ejecutar la tarea en el navegador antes de responder", "Eliminar todas las tareas pendientes", "Esperar hasta que un worker termine el trabajo"],
-            correct: "Guardar la tarea en una cola para procesarla después",
-            explanation: "`queue.add` publica el trabajo en la cola. La ejecución queda desacoplada y puede realizarla un worker."
-          },
-          1: {
-            prompt: "¿Qué hace el worker al ejecutar `processNext`?",
-            snippet: "async function processNext() {\n  const job = await queue.take();\n  await sendWorklyNotification(job.data);\n  await job.ack();\n}",
-            choices: ["Obtiene un trabajo, procesa la notificación y confirma su éxito", "Crea una cola nueva por cada notificación", "Reintenta el mismo trabajo indefinidamente", "Confirma el trabajo antes de procesarlo"],
-            correct: "Obtiene un trabajo, procesa la notificación y confirma su éxito",
-            explanation: "`take` obtiene un trabajo; luego se procesa y `ack` confirma que terminó correctamente."
-          },
-          2: {
-            prompt: "¿Qué ventaja busca `Promise.all` en este fragmento?",
-            snippet: "const [profile, tasks] = await Promise.all([\n  getWorklyProfile(userId),\n  getWorklyTasks(userId),\n]);",
-            choices: ["Solicitar el perfil y las tareas en paralelo y esperar ambos resultados", "Ejecutar primero el perfil y luego las tareas obligatoriamente", "Cancelar las dos solicitudes si una tarda más de un segundo", "Guardar ambas respuestas en una cola persistente"],
-            correct: "Solicitar el perfil y las tareas en paralelo y esperar ambos resultados",
-            explanation: "Las dos promesas independientes se inician juntas; `Promise.all` continúa cuando ambas se resuelven y falla si alguna rechaza."
-          },
-          3: {
-            prompt: "¿Para qué sirve la demora creciente de `retry`?",
-            snippet: "async function retry(job, attempt) {\n  const delayMs = 1000 * 2 ** attempt;\n  await wait(delayMs);\n  return queue.add('workly-task', job);\n}",
-            choices: ["Esperar progresivamente antes de volver a encolar una tarea fallida", "Aumentar el número de workers en cada intento", "Marcar la tarea como completada sin ejecutarla", "Reducir el tiempo de espera en cada reintento"],
-            correct: "Esperar progresivamente antes de volver a encolar una tarea fallida",
-            explanation: "El retraso exponencial espacia los reintentos, lo que ayuda a no sobrecargar un servicio que presenta una falla temporal."
-          },
-          4: {
-            prompt: "¿Qué evita el uso de `operationId` en esta función?",
-            snippet: "async function createWorklyTask(input, operationId) {\n  return db.insertOrGetByUniqueKey(\n    { ...input, operationId },\n    'operationId',\n  );\n}",
-            choices: ["Crear duplicados si la misma solicitud se reenvía", "Que dos usuarios consulten tareas al mismo tiempo", "Que la base de datos almacene el identificador", "La necesidad de validar los datos de entrada"],
-            correct: "Crear duplicados si la misma solicitud se reenvía",
-            explanation: "La operación atómica inserta una sola vez por `operationId` y devuelve el registro existente si llega una solicitud repetida. La base de datos debe aplicar una restricción única sobre esa clave."
-          },
-          5: {
-            prompt: "¿Qué efecto tiene `concurrency: 5` en la configuración del worker?",
-            snippet: "const worker = createWorker('workly-tasks', handleTask, {\n  concurrency: 5,\n});",
-            choices: ["Permite procesar hasta cinco trabajos concurrentemente en ese worker", "Repite cada trabajo cinco veces", "Crea cinco colas independientes", "Espera cinco segundos antes de procesar cada trabajo"],
-            correct: "Permite procesar hasta cinco trabajos concurrentemente en ese worker",
-            explanation: "La concurrencia limita cuántos trabajos maneja simultáneamente esa instancia del worker; no implica que cada trabajo se repita."
-          },
-          6: {
-            prompt: "¿Qué sucede cuando se agotan los intentos configurados?",
-            snippet: "if (job.attemptsMade >= job.maxAttempts) {\n  await deadLetterQueue.add('failed-workly-task', job.data);\n  return;\n}",
-            choices: ["El trabajo se envía a una cola de fallos para su inspección", "Se confirma como exitoso aunque haya fallado", "Se vuelve a procesar sin límite en la cola principal", "Se elimina también el historial de intentos"],
-            correct: "El trabajo se envía a una cola de fallos para su inspección",
-            explanation: "Una dead-letter queue aísla los trabajos que no pudieron completarse tras sus reintentos para permitir diagnóstico o recuperación."
-          },
-          7: {
-            prompt: "¿Por qué se publica `TaskCompleted` después de guardar el resultado?",
-            snippet: "const result = await runWorklyTask(job.data);\nawait results.save(job.id, result);\nawait events.publish({ type: 'TaskCompleted', taskId: job.id });",
-            choices: ["Para notificar a otros componentes que la tarea terminó y su resultado ya fue guardado", "Para pedirle a otro servicio que ejecute la tarea dos veces", "Para borrar la tarea de la base de datos", "Para bloquear a los consumidores de eventos"],
-            correct: "Para notificar a otros componentes que la tarea terminó y su resultado ya fue guardado",
-            explanation: "El evento comunica un hecho ocurrido. Publicarlo después de persistir el resultado evita anunciar como finalizado un trabajo aún no guardado."
-          },
-          8: {
-            prompt: "¿Qué patrón de resiliencia representa este control?",
-            snippet: "if (circuit.isOpen()) {\n  throw new Error('Workly provider temporarily unavailable');\n}\nreturn circuit.call(() => provider.request(data));",
-            choices: ["Circuit breaker: evita llamar temporalmente a un servicio que falla", "Worker: toma y confirma trabajos de una cola", "Partición: divide un conjunto de datos", "Replicación: crea copias de datos"],
-            correct: "Circuit breaker: evita llamar temporalmente a un servicio que falla",
-            explanation: "Cuando el circuito está abierto, se rechazan llamadas de inmediato para contener fallas y dar oportunidad de recuperación al servicio dependiente."
-          },
-          9: {
-            prompt: "¿Qué aporta `Promise.allSettled` frente a `Promise.all` en este caso?",
-            snippet: "const outcomes = await Promise.allSettled([\n  syncWorklyProfile(userId),\n  syncWorklyCalendar(userId),\n]);",
-            choices: ["Devuelve el resultado de cada sincronización aunque alguna haya fallado", "Detiene la segunda sincronización si la primera falla", "Garantiza que ambas operaciones se guarden en una transacción", "Reintenta automáticamente las sincronizaciones fallidas"],
-            correct: "Devuelve el resultado de cada sincronización aunque alguna haya fallado",
-            explanation: "`Promise.allSettled` espera todas las promesas y reporta por separado si cada una se cumplió o rechazó; no hace reintentos ni crea una transacción."
-          }
-        }
-      },
-    {
-      name: "Robótica",
-      description: "Fundamentos de robótica, microcontroladores, componentes electrónicos, sensores, actuadores, circuitos y diseño de robots.",
-      topics: [
-        ["Fundamentos de robótica", "Disciplina que combina ingeniería, ciencia y tecnología para diseñar y construir robots.", "Se define qué tareas realizará un robot y cómo integrar sus componentes.", "comprender la estructura y el funcionamiento de los robots"],
-        ["Control y sensores", "Los sensores captan información del entorno y los programas microcontrolados permiten procesarla y responder.", "Un sensor mide una condición y envía la lectura al microcontrolador.", "programar dispositivos y captar señales del entorno"],
-        ["Actuadores y circuitos", "Los actuadores transforman señales de control en movimientos o acciones físicas.", "Un motor recibe una señal para cambiar la dirección de un robot móvil.", "implementar circuitos que produzcan acciones físicas"],
-        ["Diseño y aplicaciones", "El diseño adapta la estructura, los componentes y el control del robot a sus funciones y entorno.", "Se seleccionan sensores, actuadores y materiales para una aplicación específica.", "diseñar robots considerando sus requisitos y aplicaciones"],
-      ],
-      questions: roboticsQuestions,
-    },
     ];

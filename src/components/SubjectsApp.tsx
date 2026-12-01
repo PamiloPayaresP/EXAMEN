@@ -34,7 +34,7 @@ interface EquationToken {
 
 type View = 'dashboard' | 'subject' | 'quiz' | 'results';
 
-const subjectIcons = ['AE', 'ARQ', 'SEG', 'SIG', 'IE', 'PD', 'ROB'];
+const subjectIcons = ['AE', 'SEG', 'SIG', 'IE'];
 const questionForms = [
   (topic: Subject['topics'][number]) => `¿Qué opción define correctamente «${topic[0]}»?`,
   (topic: Subject['topics'][number]) =>
@@ -66,7 +66,7 @@ function makeQuestionBank(subject: Subject, subjectIndex: number): StudyQuestion
       choices: shuffle(question.choices),
       correct: question.correct,
       equation: null,
-      kind: `Unidad ${question.unit} · Robótica`,
+      kind: `Unidad ${question.unit}`,
       explanation: question.explanation,
     }));
   }
